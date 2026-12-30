@@ -1,0 +1,6004 @@
+{
+  "name": "Netjes Bank Layout v4",
+  "version": 4,
+  "author": "Steve Vergunst",
+  "description": "Meest overzichtelijke bank, uitgebreid profiel met 530 items: coins vast linksboven in de main tab, melee/ranged/mage apart high naar low tier, runes in volgorde, pots, food, quest items, skill supplies met alle skilling outfits, overig/loot met boss loot, clue rewards en untradeables, en als laatste junk. Vaste rijen per categorie, placeholders met itemnaam overal.",
+  "columns": 8,
+  "tabs": [
+    {
+      "tab": 1,
+      "name": "Main tab — coins + melee gear (high naar low tier)",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 995,
+          "name": "Coins",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 22325,
+          "name": "Scythe of vitur",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 26219,
+          "name": "Osmumten's fang",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 28338,
+          "name": "Soulreaper axe",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 13652,
+          "name": "Dragon claws",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 27690,
+          "name": "Voidwaker",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 22978,
+          "name": "Dragon hunter lance",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 12006,
+          "name": "Abyssal tentacle",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 4151,
+          "name": "Abyssal whip",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 13576,
+          "name": "Dragon warhammer",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 11802,
+          "name": "Armadyl godsword",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 11804,
+          "name": "Bandos godsword",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 11806,
+          "name": "Saradomin godsword",
+          "placeholder": true,
+          "section": "Main — coins linksboven + wapens high tier"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Wapens mid/low tier",
+          "placeholder": false
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Wapens mid/low tier",
+          "placeholder": false
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Wapens mid/low tier",
+          "placeholder": false
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 11808,
+          "name": "Zamorak godsword",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 19675,
+          "name": "Arclight",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 4587,
+          "name": "Dragon scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": 5698,
+          "name": "Dragon dagger(p++)",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": 1305,
+          "name": "Dragon longsword",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": 1434,
+          "name": "Dragon mace",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": 1333,
+          "name": "Rune scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": 1213,
+          "name": "Rune dagger",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 1331,
+          "name": "Adamant scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 1329,
+          "name": "Mithril scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 1327,
+          "name": "Black scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 1325,
+          "name": "Steel scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 1323,
+          "name": "Iron scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": 1321,
+          "name": "Bronze scimitar",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": 1277,
+          "name": "Bronze sword",
+          "placeholder": true,
+          "section": "Wapens mid/low tier"
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Armour high tier",
+          "placeholder": false
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 26382,
+          "name": "Torva full helm",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 26384,
+          "name": "Torva platebody",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 26386,
+          "name": "Torva platelegs",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 11832,
+          "name": "Bandos chestplate",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 11834,
+          "name": "Bandos tassets",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 11836,
+          "name": "Bandos boots",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 22326,
+          "name": "Justiciar faceguard",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": 22327,
+          "name": "Justiciar chestguard",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 22328,
+          "name": "Justiciar legguards",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 12817,
+          "name": "Elysian spirit shield",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 11283,
+          "name": "Dragonfire shield",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 22322,
+          "name": "Avernic defender",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 12954,
+          "name": "Dragon defender",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 13239,
+          "name": "Primordial boots",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 11840,
+          "name": "Dragon boots",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": 19553,
+          "name": "Amulet of torture",
+          "placeholder": true,
+          "section": "Armour high tier"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 6585,
+          "name": "Amulet of fury",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 21295,
+          "name": "Infernal cape",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 6570,
+          "name": "Fire cape",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 7462,
+          "name": "Barrows gloves",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 22981,
+          "name": "Ferocious gloves",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": 10551,
+          "name": "Fighter torso",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": 10548,
+          "name": "Fighter hat",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": 11665,
+          "name": "Void knight melee helm",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 8839,
+          "name": "Void knight top",
+          "placeholder": true,
+          "section": "Gear en accessoires"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 60,
+          "row": 7,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 61,
+          "row": 7,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 62,
+          "row": 7,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 63,
+          "row": 7,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Void en rune armour",
+          "placeholder": false
+        },
+        {
+          "slot": 64,
+          "row": 8,
+          "column": 0,
+          "itemId": 8840,
+          "name": "Void knight robe",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 65,
+          "row": 8,
+          "column": 1,
+          "itemId": 8842,
+          "name": "Void knight gloves",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 66,
+          "row": 8,
+          "column": 2,
+          "itemId": 1127,
+          "name": "Rune platebody",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 67,
+          "row": 8,
+          "column": 3,
+          "itemId": 1079,
+          "name": "Rune platelegs",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 68,
+          "row": 8,
+          "column": 4,
+          "itemId": 1163,
+          "name": "Rune full helm",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 69,
+          "row": 8,
+          "column": 5,
+          "itemId": 1201,
+          "name": "Rune kiteshield",
+          "placeholder": true,
+          "section": "Void en rune armour"
+        },
+        {
+          "slot": 70,
+          "row": 8,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 71,
+          "row": 8,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 72,
+          "row": 9,
+          "column": 0,
+          "itemId": 22324,
+          "name": "Ghrazi rapier",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 73,
+          "row": 9,
+          "column": 1,
+          "itemId": 21003,
+          "name": "Elder maul",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 74,
+          "row": 9,
+          "column": 2,
+          "itemId": 13263,
+          "name": "Abyssal bludgeon",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 75,
+          "row": 9,
+          "column": 3,
+          "itemId": 13265,
+          "name": "Abyssal dagger",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 76,
+          "row": 9,
+          "column": 4,
+          "itemId": 11824,
+          "name": "Zamorakian spear",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 77,
+          "row": 9,
+          "column": 5,
+          "itemId": 11730,
+          "name": "Saradomin sword",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 78,
+          "row": 9,
+          "column": 6,
+          "itemId": 21009,
+          "name": "Dragon sword",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 79,
+          "row": 9,
+          "column": 7,
+          "itemId": 11865,
+          "name": "Slayer helmet (i)",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 80,
+          "row": 10,
+          "column": 0,
+          "itemId": 11773,
+          "name": "Berserker ring (i)",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 81,
+          "row": 10,
+          "column": 1,
+          "itemId": 11772,
+          "name": "Warrior ring (i)",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 82,
+          "row": 10,
+          "column": 2,
+          "itemId": 12605,
+          "name": "Tyrannical ring",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 83,
+          "row": 10,
+          "column": 3,
+          "itemId": 12603,
+          "name": "Treasonous ring",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 84,
+          "row": 10,
+          "column": 4,
+          "itemId": 20724,
+          "name": "Imbued heart",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 85,
+          "row": 10,
+          "column": 5,
+          "itemId": 27641,
+          "name": "Saturated heart",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 86,
+          "row": 10,
+          "column": 6,
+          "itemId": 25975,
+          "name": "Lightbearer",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        },
+        {
+          "slot": 87,
+          "row": 10,
+          "column": 7,
+          "itemId": 29801,
+          "name": "Amulet of rancour",
+          "placeholder": true,
+          "section": "Boss gear en imbued untradeables"
+        }
+      ],
+      "sections": [
+        "Main — coins linksboven + wapens high tier",
+        "Wapens mid/low tier",
+        "Armour high tier",
+        "Gear en accessoires",
+        "Void en rune armour",
+        "Boss gear en imbued untradeables"
+      ]
+    },
+    {
+      "tab": 2,
+      "name": "Ranged gear (high naar low tier)",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 20997,
+          "name": "Twisted bow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 26374,
+          "name": "Zaryte crossbow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 21012,
+          "name": "Dragon hunter crossbow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 11785,
+          "name": "Armadyl crossbow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 12926,
+          "name": "Toxic blowpipe",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 9185,
+          "name": "Rune crossbow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 861,
+          "name": "Magic shortbow",
+          "placeholder": true,
+          "section": "Wapens high naar low"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Armour en accessoires",
+          "placeholder": false
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 11826,
+          "name": "Armadyl helmet",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 11828,
+          "name": "Armadyl chestplate",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 11830,
+          "name": "Armadyl chainskirt",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 11664,
+          "name": "Void knight ranger helm",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 19547,
+          "name": "Necklace of anguish",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 13237,
+          "name": "Pegasian boots",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": 22109,
+          "name": "Ava's assembler",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": 10499,
+          "name": "Ava's accumulator",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 2503,
+          "name": "Black d'hide body",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Arrows high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 2497,
+          "name": "Black d'hide chaps",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 11212,
+          "name": "Dragon arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 21326,
+          "name": "Amethyst arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 892,
+          "name": "Rune arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 890,
+          "name": "Adamant arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": 888,
+          "name": "Mithril arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": 886,
+          "name": "Steel arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": 884,
+          "name": "Iron arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 882,
+          "name": "Bronze arrow",
+          "placeholder": true,
+          "section": "Arrows high naar low"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Bolts high naar low",
+          "placeholder": false
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 21932,
+          "name": "Dragon bolts (e)",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 9245,
+          "name": "Onyx bolts (e)",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 9244,
+          "name": "Dragonstone bolts (e)",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 9243,
+          "name": "Diamond bolts (e)",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 9242,
+          "name": "Ruby bolts (e)",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 13280,
+          "name": "Broad bolts",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 8882,
+          "name": "Bone bolts",
+          "placeholder": true,
+          "section": "Bolts high naar low"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 27226,
+          "name": "Masori mask",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 27229,
+          "name": "Masori body",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 27232,
+          "name": "Masori chaps",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 26235,
+          "name": "Zaryte vambraces",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 27610,
+          "name": "Venator bow",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": 20849,
+          "name": "Dragon thrownaxe",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": 22804,
+          "name": "Dragon knife",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": 11771,
+          "name": "Archer ring (i)",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 2577,
+          "name": "Ranger boots",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": 2581,
+          "name": "Robin hood hat",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": 10334,
+          "name": "3rd age range top",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": 10336,
+          "name": "3rd age range legs",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 60,
+          "row": 7,
+          "column": 4,
+          "itemId": 10338,
+          "name": "3rd age range coif",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        },
+        {
+          "slot": 61,
+          "row": 7,
+          "column": 5,
+          "itemId": 10340,
+          "name": "3rd age range vambraces",
+          "placeholder": true,
+          "section": "Boss gear ranged high naar low"
+        }
+      ],
+      "sections": [
+        "Wapens high naar low",
+        "Armour en accessoires",
+        "Arrows high naar low",
+        "Bolts high naar low",
+        "Boss gear ranged high naar low"
+      ]
+    },
+    {
+      "tab": 3,
+      "name": "Mage gear en runes in volgorde",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 27275,
+          "name": "Tumeken's shadow",
+          "placeholder": true,
+          "section": "Staves high naar low"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 21006,
+          "name": "Kodai wand",
+          "placeholder": true,
+          "section": "Staves high naar low"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 22323,
+          "name": "Sanguinesti staff",
+          "placeholder": true,
+          "section": "Staves high naar low"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 12899,
+          "name": "Trident of the swamp",
+          "placeholder": true,
+          "section": "Staves high naar low"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 4675,
+          "name": "Ancient staff",
+          "placeholder": true,
+          "section": "Staves high naar low"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Armour en accessoires",
+          "placeholder": false
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Armour en accessoires",
+          "placeholder": false
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Armour en accessoires",
+          "placeholder": false
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 21018,
+          "name": "Ancestral hat",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 21021,
+          "name": "Ancestral robe top",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 21024,
+          "name": "Ancestral robe bottom",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 11663,
+          "name": "Void knight mage helm",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 12002,
+          "name": "Occult necklace",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 19544,
+          "name": "Tormented bracelet",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": 13235,
+          "name": "Eternal boots",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": 4091,
+          "name": "Mystic robe top",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 4093,
+          "name": "Mystic robe bottom",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 27281,
+          "name": "Divine rune pouch",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 12791,
+          "name": "Rune pouch",
+          "placeholder": true,
+          "section": "Armour en accessoires"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Runes in volgorde",
+          "placeholder": false
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Runes in volgorde",
+          "placeholder": false
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Runes in volgorde",
+          "placeholder": false
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Runes in volgorde",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Runes in volgorde",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 556,
+          "name": "Air rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 555,
+          "name": "Water rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 557,
+          "name": "Earth rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 554,
+          "name": "Fire rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 558,
+          "name": "Mind rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": 559,
+          "name": "Body rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": 564,
+          "name": "Cosmic rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": 562,
+          "name": "Chaos rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 9075,
+          "name": "Astral rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 561,
+          "name": "Nature rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 563,
+          "name": "Law rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 560,
+          "name": "Death rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 565,
+          "name": "Blood rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 566,
+          "name": "Soul rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 21880,
+          "name": "Wrath rune",
+          "placeholder": true,
+          "section": "Runes in volgorde"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 28254,
+          "name": "Virtus mask",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 28256,
+          "name": "Virtus robe top",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 28258,
+          "name": "Virtus robe bottom",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 25985,
+          "name": "Elidinis' ward",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 11791,
+          "name": "Staff of the dead",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 12904,
+          "name": "Toxic staff of the dead",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 11907,
+          "name": "Trident of the seas",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": 11998,
+          "name": "Smoke battlestaff",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 11787,
+          "name": "Steam battlestaff",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 11770,
+          "name": "Seers ring (i)",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 2579,
+          "name": "Wizard boots",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 6914,
+          "name": "Master wand",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 6916,
+          "name": "Infinity top",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": 6918,
+          "name": "Infinity bottoms",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": 6915,
+          "name": "Infinity hat",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": 6920,
+          "name": "Infinity boots",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 6922,
+          "name": "Infinity gloves",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": 10342,
+          "name": "3rd age robe top",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": 10344,
+          "name": "3rd age robe",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": 10346,
+          "name": "3rd age mage hat",
+          "placeholder": true,
+          "section": "Boss gear mage en clue rewards"
+        }
+      ],
+      "sections": [
+        "Staves high naar low",
+        "Armour en accessoires",
+        "Runes in volgorde",
+        "Boss gear mage en clue rewards"
+      ]
+    },
+    {
+      "tab": 4,
+      "name": "Potions in volgorde",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 23685,
+          "name": "Divine super combat potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 12695,
+          "name": "Super combat potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 23733,
+          "name": "Divine ranging potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 2444,
+          "name": "Ranging potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 3040,
+          "name": "Magic potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 22461,
+          "name": "Bastion potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 22451,
+          "name": "Battlemage potion(4)",
+          "placeholder": true,
+          "section": "Combat pots"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Herstel pots",
+          "placeholder": false
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 6685,
+          "name": "Saradomin brew(4)",
+          "placeholder": true,
+          "section": "Herstel pots"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 3024,
+          "name": "Super restore(4)",
+          "placeholder": true,
+          "section": "Herstel pots"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 2434,
+          "name": "Prayer potion(4)",
+          "placeholder": true,
+          "section": "Herstel pots"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 2436,
+          "name": "Super attack(4)",
+          "placeholder": true,
+          "section": "Herstel pots"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 2440,
+          "name": "Super strength(4)",
+          "placeholder": true,
+          "section": "Herstel pots"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Boost pots",
+          "placeholder": false
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Boost pots",
+          "placeholder": false
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Boost pots",
+          "placeholder": false
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 2442,
+          "name": "Super defence(4)",
+          "placeholder": true,
+          "section": "Boost pots"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 12625,
+          "name": "Stamina potion(4)",
+          "placeholder": true,
+          "section": "Boost pots"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 12913,
+          "name": "Anti-venom+(4)",
+          "placeholder": true,
+          "section": "Boost pots"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Bescherming pots",
+          "placeholder": false
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Bescherming pots",
+          "placeholder": false
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Bescherming pots",
+          "placeholder": false
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Bescherming pots",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Bescherming pots",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 5952,
+          "name": "Antidote++(4)",
+          "placeholder": true,
+          "section": "Bescherming pots"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 21978,
+          "name": "Super antifire potion(4)",
+          "placeholder": true,
+          "section": "Bescherming pots"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 11951,
+          "name": "Extended antifire(4)",
+          "placeholder": true,
+          "section": "Bescherming pots"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 2452,
+          "name": "Antifire potion(4)",
+          "placeholder": true,
+          "section": "Bescherming pots"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 2450,
+          "name": "Zamorak brew(4)",
+          "placeholder": true,
+          "section": "Bescherming pots"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Overige pots",
+          "placeholder": false
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Overige pots",
+          "placeholder": false
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Overige pots",
+          "placeholder": false
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 10925,
+          "name": "Sanfew serum(4)",
+          "placeholder": true,
+          "section": "Overige pots"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 4417,
+          "name": "Guthix rest(4)",
+          "placeholder": true,
+          "section": "Overige pots"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 3016,
+          "name": "Super energy(4)",
+          "placeholder": true,
+          "section": "Overige pots"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 3008,
+          "name": "Energy potion(4)",
+          "placeholder": true,
+          "section": "Overige pots"
+        }
+      ],
+      "sections": [
+        "Combat pots",
+        "Herstel pots",
+        "Boost pots",
+        "Bescherming pots",
+        "Overige pots"
+      ]
+    },
+    {
+      "tab": 5,
+      "name": "Food op heal-volgorde",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 13441,
+          "name": "Anglerfish",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 391,
+          "name": "Manta ray",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 11936,
+          "name": "Dark crab",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 385,
+          "name": "Shark",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 397,
+          "name": "Sea turtle",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 7946,
+          "name": "Monkfish",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 3144,
+          "name": "Cooked karambwan",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 373,
+          "name": "Swordfish",
+          "placeholder": true,
+          "section": "Hoog heal food"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 379,
+          "name": "Lobster",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 361,
+          "name": "Tuna",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 329,
+          "name": "Salmon",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 333,
+          "name": "Trout",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 351,
+          "name": "Pike",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 347,
+          "name": "Herring",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": 327,
+          "name": "Sardine",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": 315,
+          "name": "Shrimps",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 319,
+          "name": "Anchovies",
+          "placeholder": true,
+          "section": "Laag heal food"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Combo food en gebak",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 7060,
+          "name": "Tuna potato",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 7058,
+          "name": "Mushroom potato",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 6705,
+          "name": "Potato with cheese",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 2301,
+          "name": "Pineapple pizza",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 2297,
+          "name": "Anchovy pizza",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": 1897,
+          "name": "Chocolate cake",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": 1891,
+          "name": "Cake",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": 2309,
+          "name": "Bread",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 2140,
+          "name": "Cooked chicken",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 2142,
+          "name": "Cooked meat",
+          "placeholder": true,
+          "section": "Combo food en gebak"
+        }
+      ],
+      "sections": [
+        "Hoog heal food",
+        "Laag heal food",
+        "Combo food en gebak"
+      ]
+    },
+    {
+      "tab": 6,
+      "name": "Quest items en teleports",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 9813,
+          "name": "Quest point cape",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 9814,
+          "name": "Quest point hood",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 772,
+          "name": "Dramen staff",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 771,
+          "name": "Dramen branch",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 552,
+          "name": "Ghostspeak amulet",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 4677,
+          "name": "Catspeak amulet",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 4678,
+          "name": "M'speak amulet",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 2402,
+          "name": "Silverlight",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 6746,
+          "name": "Darklight",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 35,
+          "name": "Excalibur",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 14632,
+          "name": "Enhanced excalibur",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 6714,
+          "name": "Holy wrench",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 3840,
+          "name": "Holy book",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 3842,
+          "name": "Unholy book",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": 3844,
+          "name": "Book of balance",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": 12608,
+          "name": "Book of war",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 12610,
+          "name": "Book of law",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 12612,
+          "name": "Book of darkness",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 11061,
+          "name": "Ancient mace",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": 12017,
+          "name": "Salve amulet(ei)",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": 4081,
+          "name": "Salve amulet",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": 10581,
+          "name": "Keris",
+          "placeholder": true,
+          "section": "Quest gear"
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Quest items",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Quest items",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 6754,
+          "name": "Enchanted key",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 1590,
+          "name": "Dusty key",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 1854,
+          "name": "Shantay pass",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 9083,
+          "name": "Seal of passage",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 4251,
+          "name": "Ectophial",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": 19564,
+          "name": "Royal seed pod",
+          "placeholder": true,
+          "section": "Quest items"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Teleports en jewellery",
+          "placeholder": false
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Teleports en jewellery",
+          "placeholder": false
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 11194,
+          "name": "Digsite pendant",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 21146,
+          "name": "Necklace of passage",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 11105,
+          "name": "Skills necklace",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 3853,
+          "name": "Games necklace",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 2552,
+          "name": "Ring of dueling",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 11126,
+          "name": "Combat bracelet",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 11978,
+          "name": "Amulet of glory(6)",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": 19707,
+          "name": "Amulet of eternal glory",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 2572,
+          "name": "Ring of wealth",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 11866,
+          "name": "Slayer ring",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 8007,
+          "name": "Varrock teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 8008,
+          "name": "Lumbridge teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 8009,
+          "name": "Falador teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 8010,
+          "name": "Camelot teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 8011,
+          "name": "Ardougne teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": 8012,
+          "name": "Watchtower teleport",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 8013,
+          "name": "Teleport to house",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 3695,
+          "name": "Enchanted lyre",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 6465,
+          "name": "Camulet",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 9013,
+          "name": "Skull sceptre",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 9044,
+          "name": "Pharaoh's sceptre",
+          "placeholder": true,
+          "section": "Teleports en jewellery"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 13124,
+          "name": "Ardougne cloak 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": 13114,
+          "name": "Morytania legs 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": 13142,
+          "name": "Fremennik sea boots 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": 13103,
+          "name": "Karamja gloves 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 60,
+          "row": 7,
+          "column": 4,
+          "itemId": 13107,
+          "name": "Varrock armour 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 61,
+          "row": 7,
+          "column": 5,
+          "itemId": 13117,
+          "name": "Falador shield 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 62,
+          "row": 7,
+          "column": 6,
+          "itemId": 13140,
+          "name": "Kandarin headgear 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 63,
+          "row": 7,
+          "column": 7,
+          "itemId": 13133,
+          "name": "Desert amulet 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 64,
+          "row": 8,
+          "column": 0,
+          "itemId": 13144,
+          "name": "Western banner 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 65,
+          "row": 8,
+          "column": 1,
+          "itemId": 22947,
+          "name": "Rada's blessing 4",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 66,
+          "row": 8,
+          "column": 2,
+          "itemId": 25818,
+          "name": "Book of the dead",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 67,
+          "row": 8,
+          "column": 3,
+          "itemId": 25814,
+          "name": "Kharedst's memoirs",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 68,
+          "row": 8,
+          "column": 4,
+          "itemId": 13393,
+          "name": "Xeric's talisman",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 69,
+          "row": 8,
+          "column": 5,
+          "itemId": 11941,
+          "name": "Looting bag",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        },
+        {
+          "slot": 70,
+          "row": 8,
+          "column": 6,
+          "itemId": 21028,
+          "name": "Dragon harpoon",
+          "placeholder": true,
+          "section": "Diary rewards en untradeables"
+        }
+      ],
+      "sections": [
+        "Quest gear",
+        "Quest items",
+        "Teleports en jewellery",
+        "Diary rewards en untradeables"
+      ]
+    },
+    {
+      "tab": 7,
+      "name": "Skill supplies",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 7936,
+          "name": "Pure essence",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 1436,
+          "name": "Rune essence",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 453,
+          "name": "Coal",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 440,
+          "name": "Iron ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 444,
+          "name": "Gold ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 447,
+          "name": "Mithril ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 449,
+          "name": "Adamantite ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 451,
+          "name": "Runite ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 442,
+          "name": "Silver ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 436,
+          "name": "Copper ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 438,
+          "name": "Tin ore",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 2349,
+          "name": "Bronze bar",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 2351,
+          "name": "Iron bar",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 2353,
+          "name": "Steel bar",
+          "placeholder": true,
+          "section": "Essence en erts"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Bars",
+          "placeholder": false
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Bars",
+          "placeholder": false
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 2355,
+          "name": "Silver bar",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 2357,
+          "name": "Gold bar",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 2359,
+          "name": "Mithril bar",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": 2361,
+          "name": "Adamantite bar",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": 2363,
+          "name": "Runite bar",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": 1513,
+          "name": "Magic logs",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": 19669,
+          "name": "Redwood logs",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": 1515,
+          "name": "Yew logs",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 1517,
+          "name": "Maple logs",
+          "placeholder": true,
+          "section": "Bars"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Logs",
+          "placeholder": false
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 1519,
+          "name": "Willow logs",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 1521,
+          "name": "Oak logs",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 1511,
+          "name": "Logs",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 6333,
+          "name": "Teak logs",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 6332,
+          "name": "Mahogany logs",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 1779,
+          "name": "Flax",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 1777,
+          "name": "Bow string",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": 22124,
+          "name": "Superior dragon bones",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 536,
+          "name": "Dragon bones",
+          "placeholder": true,
+          "section": "Logs"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Bones en herblore",
+          "placeholder": false
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 6812,
+          "name": "Wyvern bones",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 532,
+          "name": "Big bones",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 526,
+          "name": "Bones",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 269,
+          "name": "Torstol",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 3000,
+          "name": "Snapdragon",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": 257,
+          "name": "Ranarr weed",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": 2998,
+          "name": "Toadflax",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": 2481,
+          "name": "Lantadyme",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 267,
+          "name": "Dwarf weed",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": 265,
+          "name": "Cadantine",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": 263,
+          "name": "Kwuarm",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": 261,
+          "name": "Avantoe",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 60,
+          "row": 7,
+          "column": 4,
+          "itemId": 259,
+          "name": "Irit leaf",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 61,
+          "row": 7,
+          "column": 5,
+          "itemId": 255,
+          "name": "Harralander",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 62,
+          "row": 7,
+          "column": 6,
+          "itemId": 253,
+          "name": "Tarromin",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 63,
+          "row": 7,
+          "column": 7,
+          "itemId": 251,
+          "name": "Marrentill",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 64,
+          "row": 8,
+          "column": 0,
+          "itemId": 249,
+          "name": "Guam leaf",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 65,
+          "row": 8,
+          "column": 1,
+          "itemId": 5304,
+          "name": "Torstol seed",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 66,
+          "row": 8,
+          "column": 2,
+          "itemId": 5300,
+          "name": "Snapdragon seed",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 67,
+          "row": 8,
+          "column": 3,
+          "itemId": 5295,
+          "name": "Ranarr seed",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 68,
+          "row": 8,
+          "column": 4,
+          "itemId": 960,
+          "name": "Plank",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 69,
+          "row": 8,
+          "column": 5,
+          "itemId": 8778,
+          "name": "Oak plank",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 70,
+          "row": 8,
+          "column": 6,
+          "itemId": 8780,
+          "name": "Teak plank",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 71,
+          "row": 8,
+          "column": 7,
+          "itemId": 8782,
+          "name": "Mahogany plank",
+          "placeholder": true,
+          "section": "Bones en herblore"
+        },
+        {
+          "slot": 72,
+          "row": 9,
+          "column": 0,
+          "itemId": 1539,
+          "name": "Steel nails",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 73,
+          "row": 9,
+          "column": 1,
+          "itemId": 1631,
+          "name": "Uncut dragonstone",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 74,
+          "row": 9,
+          "column": 2,
+          "itemId": 1617,
+          "name": "Uncut diamond",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 75,
+          "row": 9,
+          "column": 3,
+          "itemId": 1603,
+          "name": "Uncut ruby",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 76,
+          "row": 9,
+          "column": 4,
+          "itemId": 1605,
+          "name": "Uncut emerald",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 77,
+          "row": 9,
+          "column": 5,
+          "itemId": 1607,
+          "name": "Uncut sapphire",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 78,
+          "row": 9,
+          "column": 6,
+          "itemId": 11850,
+          "name": "Graceful hood",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 79,
+          "row": 9,
+          "column": 7,
+          "itemId": 11852,
+          "name": "Graceful top",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 80,
+          "row": 10,
+          "column": 0,
+          "itemId": 11854,
+          "name": "Graceful legs",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 81,
+          "row": 10,
+          "column": 1,
+          "itemId": 11856,
+          "name": "Graceful gloves",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 82,
+          "row": 10,
+          "column": 2,
+          "itemId": 11858,
+          "name": "Graceful boots",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 83,
+          "row": 10,
+          "column": 3,
+          "itemId": 11860,
+          "name": "Graceful cape",
+          "placeholder": true,
+          "section": "Farming en construction"
+        },
+        {
+          "slot": 84,
+          "row": 10,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Gems en skilling outfits",
+          "placeholder": false
+        },
+        {
+          "slot": 85,
+          "row": 10,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Gems en skilling outfits",
+          "placeholder": false
+        },
+        {
+          "slot": 86,
+          "row": 10,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Gems en skilling outfits",
+          "placeholder": false
+        },
+        {
+          "slot": 87,
+          "row": 10,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Gems en skilling outfits",
+          "placeholder": false
+        },
+        {
+          "slot": 88,
+          "row": 11,
+          "column": 0,
+          "itemId": 10941,
+          "name": "Lumberjack hat",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 89,
+          "row": 11,
+          "column": 1,
+          "itemId": 10939,
+          "name": "Lumberjack top",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 90,
+          "row": 11,
+          "column": 2,
+          "itemId": 10940,
+          "name": "Lumberjack legs",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 91,
+          "row": 11,
+          "column": 3,
+          "itemId": 10933,
+          "name": "Lumberjack boots",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 92,
+          "row": 11,
+          "column": 4,
+          "itemId": 13258,
+          "name": "Angler hat",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 93,
+          "row": 11,
+          "column": 5,
+          "itemId": 13259,
+          "name": "Angler top",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 94,
+          "row": 11,
+          "column": 6,
+          "itemId": 13260,
+          "name": "Angler waders",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 95,
+          "row": 11,
+          "column": 7,
+          "itemId": 13261,
+          "name": "Angler boots",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 96,
+          "row": 12,
+          "column": 0,
+          "itemId": 20708,
+          "name": "Pyromancer hood",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 97,
+          "row": 12,
+          "column": 1,
+          "itemId": 20704,
+          "name": "Pyromancer garb",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 98,
+          "row": 12,
+          "column": 2,
+          "itemId": 20706,
+          "name": "Pyromancer robe",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 99,
+          "row": 12,
+          "column": 3,
+          "itemId": 20710,
+          "name": "Pyromancer boots",
+          "placeholder": true,
+          "section": "Gems en skilling outfits"
+        },
+        {
+          "slot": 100,
+          "row": 12,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 101,
+          "row": 12,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 102,
+          "row": 12,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 103,
+          "row": 12,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 104,
+          "row": 13,
+          "column": 0,
+          "itemId": 12013,
+          "name": "Prospector helmet",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 105,
+          "row": 13,
+          "column": 1,
+          "itemId": 12014,
+          "name": "Prospector jacket",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 106,
+          "row": 13,
+          "column": 2,
+          "itemId": 12015,
+          "name": "Prospector legs",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 107,
+          "row": 13,
+          "column": 3,
+          "itemId": 12016,
+          "name": "Prospector boots",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 108,
+          "row": 13,
+          "column": 4,
+          "itemId": 13647,
+          "name": "Farmer's strawhat",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 109,
+          "row": 13,
+          "column": 5,
+          "itemId": 13642,
+          "name": "Farmer's jacket",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 110,
+          "row": 13,
+          "column": 6,
+          "itemId": 13641,
+          "name": "Farmer's boro trousers",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 111,
+          "row": 13,
+          "column": 7,
+          "itemId": 13645,
+          "name": "Farmer's boots",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 112,
+          "row": 14,
+          "column": 0,
+          "itemId": 24836,
+          "name": "Carpenter's helmet",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 113,
+          "row": 14,
+          "column": 1,
+          "itemId": 24837,
+          "name": "Carpenter's shirt",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 114,
+          "row": 14,
+          "column": 2,
+          "itemId": 24838,
+          "name": "Carpenter's trousers",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 115,
+          "row": 14,
+          "column": 3,
+          "itemId": 24839,
+          "name": "Carpenter's boots",
+          "placeholder": true,
+          "section": "Skilling outfits — mining, farming, construction"
+        },
+        {
+          "slot": 116,
+          "row": 14,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 117,
+          "row": 14,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 118,
+          "row": 14,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 119,
+          "row": 14,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 120,
+          "row": 15,
+          "column": 0,
+          "itemId": 28131,
+          "name": "Smiths' tunic",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 121,
+          "row": 15,
+          "column": 1,
+          "itemId": 28132,
+          "name": "Smiths' trousers",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 122,
+          "row": 15,
+          "column": 2,
+          "itemId": 28133,
+          "name": "Smiths' gloves",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 123,
+          "row": 15,
+          "column": 3,
+          "itemId": 28134,
+          "name": "Smiths' boots",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 124,
+          "row": 15,
+          "column": 4,
+          "itemId": 5554,
+          "name": "Rogue mask",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 125,
+          "row": 15,
+          "column": 5,
+          "itemId": 5553,
+          "name": "Rogue top",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 126,
+          "row": 15,
+          "column": 6,
+          "itemId": 5555,
+          "name": "Rogue trousers",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 127,
+          "row": 15,
+          "column": 7,
+          "itemId": 5556,
+          "name": "Rogue gloves",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 128,
+          "row": 16,
+          "column": 0,
+          "itemId": 5557,
+          "name": "Rogue boots",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 129,
+          "row": 16,
+          "column": 1,
+          "itemId": 25446,
+          "name": "Zealot's helm",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 130,
+          "row": 16,
+          "column": 2,
+          "itemId": 25447,
+          "name": "Zealot's robe top",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 131,
+          "row": 16,
+          "column": 3,
+          "itemId": 25448,
+          "name": "Zealot's robe bottom",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 132,
+          "row": 16,
+          "column": 4,
+          "itemId": 25449,
+          "name": "Zealot's boots",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 133,
+          "row": 16,
+          "column": 5,
+          "itemId": 26818,
+          "name": "Hat of the eye",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 134,
+          "row": 16,
+          "column": 6,
+          "itemId": 26819,
+          "name": "Robe top of the eye",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 135,
+          "row": 16,
+          "column": 7,
+          "itemId": 26820,
+          "name": "Robe bottoms of the eye",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 136,
+          "row": 17,
+          "column": 0,
+          "itemId": 26821,
+          "name": "Boots of the eye",
+          "placeholder": true,
+          "section": "Skilling outfits — smithing, thieving, prayer, runecraft"
+        },
+        {
+          "slot": 137,
+          "row": 17,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 138,
+          "row": 17,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 139,
+          "row": 17,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 140,
+          "row": 17,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 141,
+          "row": 17,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 142,
+          "row": 17,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 143,
+          "row": 17,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 144,
+          "row": 18,
+          "column": 0,
+          "itemId": 28141,
+          "name": "Forestry hat",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 145,
+          "row": 18,
+          "column": 1,
+          "itemId": 28142,
+          "name": "Forestry top",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 146,
+          "row": 18,
+          "column": 2,
+          "itemId": 28143,
+          "name": "Forestry legs",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 147,
+          "row": 18,
+          "column": 3,
+          "itemId": 28144,
+          "name": "Forestry boots",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 148,
+          "row": 18,
+          "column": 4,
+          "itemId": 775,
+          "name": "Cooking gauntlets",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 149,
+          "row": 18,
+          "column": 5,
+          "itemId": 776,
+          "name": "Goldsmith gauntlets",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 150,
+          "row": 18,
+          "column": 6,
+          "itemId": 7409,
+          "name": "Magic secateurs",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 151,
+          "row": 18,
+          "column": 7,
+          "itemId": 25482,
+          "name": "Fish barrel",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 152,
+          "row": 19,
+          "column": 0,
+          "itemId": 13226,
+          "name": "Herb sack",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 153,
+          "row": 19,
+          "column": 1,
+          "itemId": 12020,
+          "name": "Gem bag",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 154,
+          "row": 19,
+          "column": 2,
+          "itemId": 12019,
+          "name": "Coal bag",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 155,
+          "row": 19,
+          "column": 3,
+          "itemId": 13639,
+          "name": "Seed box",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 156,
+          "row": 19,
+          "column": 4,
+          "itemId": 24474,
+          "name": "Plank sack",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 157,
+          "row": 19,
+          "column": 5,
+          "itemId": 1580,
+          "name": "Ice gloves",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 158,
+          "row": 19,
+          "column": 6,
+          "itemId": 9750,
+          "name": "Mining cape",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 159,
+          "row": 19,
+          "column": 7,
+          "itemId": 9807,
+          "name": "Woodcutting cape",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 160,
+          "row": 20,
+          "column": 0,
+          "itemId": 9768,
+          "name": "Fishing cape",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        },
+        {
+          "slot": 161,
+          "row": 20,
+          "column": 1,
+          "itemId": 9810,
+          "name": "Farming cape",
+          "placeholder": true,
+          "section": "Skilling outfits — woodcutting en tools/bags"
+        }
+      ],
+      "sections": [
+        "Essence en erts",
+        "Bars",
+        "Logs",
+        "Bones en herblore",
+        "Farming en construction",
+        "Gems en skilling outfits",
+        "Skilling outfits — mining, farming, construction",
+        "Skilling outfits — smithing, thieving, prayer, runecraft",
+        "Skilling outfits — woodcutting en tools/bags"
+      ]
+    },
+    {
+      "tab": 8,
+      "name": "Overig en loot",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 13190,
+          "name": "Old school bond",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 6529,
+          "name": "Tokkul",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 11849,
+          "name": "Mark of grace",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 12012,
+          "name": "Golden nugget",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 4278,
+          "name": "Ecto-token",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 4067,
+          "name": "Castle wars ticket",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 1464,
+          "name": "Archery ticket",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 8851,
+          "name": "Warrior guild token",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 2996,
+          "name": "Brimhaven agility ticket",
+          "placeholder": true,
+          "section": "Tokens"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Keys",
+          "placeholder": false
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 23047,
+          "name": "Ecumenical key",
+          "placeholder": true,
+          "section": "Keys"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 23494,
+          "name": "Larran's key",
+          "placeholder": true,
+          "section": "Keys"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 23962,
+          "name": "Brimstone key",
+          "placeholder": true,
+          "section": "Keys"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": 989,
+          "name": "Crystal key",
+          "placeholder": true,
+          "section": "Keys"
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Clue scrolls",
+          "placeholder": false
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Clue scrolls",
+          "placeholder": false
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Clue scrolls",
+          "placeholder": false
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Clue scrolls",
+          "placeholder": false
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 19835,
+          "name": "Clue scroll (master)",
+          "placeholder": true,
+          "section": "Clue scrolls"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 12073,
+          "name": "Clue scroll (elite)",
+          "placeholder": true,
+          "section": "Clue scrolls"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 2722,
+          "name": "Clue scroll (hard)",
+          "placeholder": true,
+          "section": "Clue scrolls"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": 2801,
+          "name": "Clue scroll (medium)",
+          "placeholder": true,
+          "section": "Clue scrolls"
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": 2677,
+          "name": "Clue scroll (easy)",
+          "placeholder": true,
+          "section": "Clue scrolls"
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 11810,
+          "name": "Armadyl hilt",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 11812,
+          "name": "Bandos hilt",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 11814,
+          "name": "Saradomin hilt",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 11816,
+          "name": "Zamorak hilt",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 11790,
+          "name": "Godsword blade",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 13231,
+          "name": "Primordial crystal",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 13227,
+          "name": "Pegasian crystal",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": 13229,
+          "name": "Eternal crystal",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 13233,
+          "name": "Smouldering stone",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 12004,
+          "name": "Kraken tentacle",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 12932,
+          "name": "Magic fang",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 12927,
+          "name": "Serpentine visage",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 12922,
+          "name": "Tanzanite fang",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 22111,
+          "name": "Dragonbone necklace",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 22006,
+          "name": "Skeletal visage",
+          "placeholder": true,
+          "section": "Boss loot — hilts, crystals en componenten"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 21043,
+          "name": "Kodai insignia",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 21079,
+          "name": "Dexterous prayer scroll",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 21034,
+          "name": "Arcane prayer scroll",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 22983,
+          "name": "Hydra leather",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 52,
+          "row": 6,
+          "column": 4,
+          "itemId": 22975,
+          "name": "Brimstone ring",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 53,
+          "row": 6,
+          "column": 5,
+          "itemId": 22966,
+          "name": "Hydra's claw",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 54,
+          "row": 6,
+          "column": 6,
+          "itemId": 24419,
+          "name": "Inquisitor's great helm",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 55,
+          "row": 6,
+          "column": 7,
+          "itemId": 24420,
+          "name": "Inquisitor's hauberk",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 56,
+          "row": 7,
+          "column": 0,
+          "itemId": 24421,
+          "name": "Inquisitor's plateskirt",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 57,
+          "row": 7,
+          "column": 1,
+          "itemId": 24417,
+          "name": "Inquisitor's mace",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 58,
+          "row": 7,
+          "column": 2,
+          "itemId": 24422,
+          "name": "Nightmare staff",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 59,
+          "row": 7,
+          "column": 3,
+          "itemId": 24511,
+          "name": "Eldritch orb",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 60,
+          "row": 7,
+          "column": 4,
+          "itemId": 24514,
+          "name": "Harmonised orb",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 61,
+          "row": 7,
+          "column": 5,
+          "itemId": 24517,
+          "name": "Volatile orb",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 62,
+          "row": 7,
+          "column": 6,
+          "itemId": 28279,
+          "name": "Ultor vestige",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 63,
+          "row": 7,
+          "column": 7,
+          "itemId": 28281,
+          "name": "Magus vestige",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 64,
+          "row": 8,
+          "column": 0,
+          "itemId": 28283,
+          "name": "Venator vestige",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 65,
+          "row": 8,
+          "column": 1,
+          "itemId": 28285,
+          "name": "Bellator vestige",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 66,
+          "row": 8,
+          "column": 2,
+          "itemId": 28334,
+          "name": "Chromium ingot",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 67,
+          "row": 8,
+          "column": 3,
+          "itemId": 27552,
+          "name": "Ancient icon",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 68,
+          "row": 8,
+          "column": 4,
+          "itemId": 27627,
+          "name": "Venator shard",
+          "placeholder": true,
+          "section": "Boss loot — raids, nightmare en DT2"
+        },
+        {
+          "slot": 69,
+          "row": 8,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 70,
+          "row": 8,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 71,
+          "row": 8,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "placeholder": false,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 72,
+          "row": 9,
+          "column": 0,
+          "itemId": 3481,
+          "name": "Gilded platebody",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 73,
+          "row": 9,
+          "column": 1,
+          "itemId": 3483,
+          "name": "Gilded platelegs",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 74,
+          "row": 9,
+          "column": 2,
+          "itemId": 3486,
+          "name": "Gilded full helm",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 75,
+          "row": 9,
+          "column": 3,
+          "itemId": 3488,
+          "name": "Gilded kiteshield",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 76,
+          "row": 9,
+          "column": 4,
+          "itemId": 10348,
+          "name": "3rd age platebody",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 77,
+          "row": 9,
+          "column": 5,
+          "itemId": 10350,
+          "name": "3rd age platelegs",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 78,
+          "row": 9,
+          "column": 6,
+          "itemId": 10352,
+          "name": "3rd age full helmet",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 79,
+          "row": 9,
+          "column": 7,
+          "itemId": 10354,
+          "name": "3rd age kiteshield",
+          "placeholder": true,
+          "section": "Clue rewards — gilded en 3rd age melee"
+        },
+        {
+          "slot": 80,
+          "row": 10,
+          "column": 0,
+          "itemId": 12821,
+          "name": "Spectral spirit shield",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 81,
+          "row": 10,
+          "column": 1,
+          "itemId": 12823,
+          "name": "Arcane spirit shield",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 82,
+          "row": 10,
+          "column": 2,
+          "itemId": 12831,
+          "name": "Blessed spirit shield",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 83,
+          "row": 10,
+          "column": 3,
+          "itemId": 21645,
+          "name": "Jar of decay",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 84,
+          "row": 10,
+          "column": 4,
+          "itemId": 24463,
+          "name": "Jar of dreams",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 85,
+          "row": 10,
+          "column": 5,
+          "itemId": 6571,
+          "name": "Uncut onyx",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 86,
+          "row": 10,
+          "column": 6,
+          "itemId": 6573,
+          "name": "Onyx",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        },
+        {
+          "slot": 87,
+          "row": 10,
+          "column": 7,
+          "itemId": 21907,
+          "name": "Vorkath's head",
+          "placeholder": true,
+          "section": "Untradeables — spirit shields en jars"
+        }
+      ],
+      "sections": [
+        "Tokens",
+        "Keys",
+        "Clue scrolls",
+        "Boss loot — hilts, crystals en componenten",
+        "Boss loot — raids, nightmare en DT2",
+        "Clue rewards — gilded en 3rd age melee",
+        "Untradeables — spirit shields en jars"
+      ]
+    },
+    {
+      "tab": 9,
+      "name": "Junk en quest items niet meer nodig",
+      "slots": [
+        {
+          "slot": 0,
+          "row": 0,
+          "column": 0,
+          "itemId": 551,
+          "name": "Ghost's skull",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 1,
+          "row": 0,
+          "column": 1,
+          "itemId": 668,
+          "name": "Blurite ore",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 2,
+          "row": 0,
+          "column": 2,
+          "itemId": 753,
+          "name": "Cadava berries",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 3,
+          "row": 0,
+          "column": 3,
+          "itemId": 1951,
+          "name": "Redberries",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 4,
+          "row": 0,
+          "column": 4,
+          "itemId": 221,
+          "name": "Eye of newt",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 5,
+          "row": 0,
+          "column": 5,
+          "itemId": 300,
+          "name": "Rat's tail",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 6,
+          "row": 0,
+          "column": 6,
+          "itemId": 2146,
+          "name": "Burnt meat",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 7,
+          "row": 0,
+          "column": 7,
+          "itemId": 1957,
+          "name": "Onion",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 8,
+          "row": 1,
+          "column": 0,
+          "itemId": 1944,
+          "name": "Egg",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 9,
+          "row": 1,
+          "column": 1,
+          "itemId": 1933,
+          "name": "Pot of flour",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 10,
+          "row": 1,
+          "column": 2,
+          "itemId": 1927,
+          "name": "Bucket of milk",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 11,
+          "row": 1,
+          "column": 3,
+          "itemId": 288,
+          "name": "Goblin mail",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 12,
+          "row": 1,
+          "column": 4,
+          "itemId": 1768,
+          "name": "Orange dye",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 13,
+          "row": 1,
+          "column": 5,
+          "itemId": 1767,
+          "name": "Blue dye",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 14,
+          "row": 1,
+          "column": 6,
+          "itemId": 1470,
+          "name": "Red bead",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 15,
+          "row": 1,
+          "column": 7,
+          "itemId": 1472,
+          "name": "Yellow bead",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 16,
+          "row": 2,
+          "column": 0,
+          "itemId": 1474,
+          "name": "Black bead",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 17,
+          "row": 2,
+          "column": 1,
+          "itemId": 1476,
+          "name": "White bead",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 18,
+          "row": 2,
+          "column": 2,
+          "itemId": 1549,
+          "name": "Stake",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 19,
+          "row": 2,
+          "column": 3,
+          "itemId": 1550,
+          "name": "Garlic",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 20,
+          "row": 2,
+          "column": 4,
+          "itemId": 1013,
+          "name": "Pink skirt",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 21,
+          "row": 2,
+          "column": 5,
+          "itemId": 2429,
+          "name": "Wig",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 22,
+          "row": 2,
+          "column": 6,
+          "itemId": 1905,
+          "name": "Asgarnian ale",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 23,
+          "row": 2,
+          "column": 7,
+          "itemId": 1907,
+          "name": "Wizard's mind bomb",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 24,
+          "row": 3,
+          "column": 0,
+          "itemId": 1913,
+          "name": "Dwarven stout",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 25,
+          "row": 3,
+          "column": 1,
+          "itemId": 1737,
+          "name": "Wool",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 26,
+          "row": 3,
+          "column": 2,
+          "itemId": 1759,
+          "name": "Ball of wool",
+          "placeholder": true,
+          "section": "Quest items niet meer nodig"
+        },
+        {
+          "slot": 27,
+          "row": 3,
+          "column": 3,
+          "itemId": -1,
+          "name": "",
+          "section": "Junk en rommel",
+          "placeholder": false
+        },
+        {
+          "slot": 28,
+          "row": 3,
+          "column": 4,
+          "itemId": -1,
+          "name": "",
+          "section": "Junk en rommel",
+          "placeholder": false
+        },
+        {
+          "slot": 29,
+          "row": 3,
+          "column": 5,
+          "itemId": -1,
+          "name": "",
+          "section": "Junk en rommel",
+          "placeholder": false
+        },
+        {
+          "slot": 30,
+          "row": 3,
+          "column": 6,
+          "itemId": -1,
+          "name": "",
+          "section": "Junk en rommel",
+          "placeholder": false
+        },
+        {
+          "slot": 31,
+          "row": 3,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Junk en rommel",
+          "placeholder": false
+        },
+        {
+          "slot": 32,
+          "row": 4,
+          "column": 0,
+          "itemId": 592,
+          "name": "Ashes",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 33,
+          "row": 4,
+          "column": 1,
+          "itemId": 314,
+          "name": "Feather",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 34,
+          "row": 4,
+          "column": 2,
+          "itemId": 6055,
+          "name": "Weeds",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 35,
+          "row": 4,
+          "column": 3,
+          "itemId": 1205,
+          "name": "Bronze dagger",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 36,
+          "row": 4,
+          "column": 4,
+          "itemId": 1203,
+          "name": "Iron dagger",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 37,
+          "row": 4,
+          "column": 5,
+          "itemId": 1279,
+          "name": "Iron sword",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 38,
+          "row": 4,
+          "column": 6,
+          "itemId": 1171,
+          "name": "Wooden shield",
+          "placeholder": true,
+          "section": "Junk en rommel"
+        },
+        {
+          "slot": 39,
+          "row": 4,
+          "column": 7,
+          "itemId": -1,
+          "name": "",
+          "section": "Lege verpakkingen en burnt food",
+          "placeholder": false
+        },
+        {
+          "slot": 40,
+          "row": 5,
+          "column": 0,
+          "itemId": 1925,
+          "name": "Bucket",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 41,
+          "row": 5,
+          "column": 1,
+          "itemId": 1929,
+          "name": "Bucket of water",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 42,
+          "row": 5,
+          "column": 2,
+          "itemId": 1931,
+          "name": "Pot",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 43,
+          "row": 5,
+          "column": 3,
+          "itemId": 1935,
+          "name": "Jug",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 44,
+          "row": 5,
+          "column": 4,
+          "itemId": 1923,
+          "name": "Bowl",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 45,
+          "row": 5,
+          "column": 5,
+          "itemId": 1887,
+          "name": "Cake tin",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 46,
+          "row": 5,
+          "column": 6,
+          "itemId": 1919,
+          "name": "Beer glass",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 47,
+          "row": 5,
+          "column": 7,
+          "itemId": 229,
+          "name": "Vial",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 48,
+          "row": 6,
+          "column": 0,
+          "itemId": 227,
+          "name": "Vial of water",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 49,
+          "row": 6,
+          "column": 1,
+          "itemId": 722,
+          "name": "Burnt lobster",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 50,
+          "row": 6,
+          "column": 2,
+          "itemId": 375,
+          "name": "Burnt swordfish",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        },
+        {
+          "slot": 51,
+          "row": 6,
+          "column": 3,
+          "itemId": 387,
+          "name": "Burnt shark",
+          "placeholder": true,
+          "section": "Lege verpakkingen en burnt food"
+        }
+      ],
+      "sections": [
+        "Quest items niet meer nodig",
+        "Junk en rommel",
+        "Lege verpakkingen en burnt food"
+      ]
+    }
+  ]
+}
